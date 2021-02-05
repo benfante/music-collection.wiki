@@ -86,3 +86,29 @@ If didn't installed Git, you usually can clone a repository using your preferred
 ![NetBeans Git Clone dialog](https://raw.githubusercontent.com/wiki/benfante/music-collection/images/NetBeansGitClone.png)
 1. Next/Next/Finish buttons...
 1. Scan the repository for projects: it should found the `music-collection-fx` Maven project.
+
+## Build the project
+
+You can build the project using the built-in Maven wrapper.
+
+1. Go to the project main folder (the one with the `pom.xml` inside):
+    ```ShellSession
+    $ cd music-collection-fx
+    ```
+1. Build the project
+    ```ShellSession
+    $ ./mvnw clean install
+    [INFO] Scanning for projects...
+    [INFO] 
+    [INFO] ----------< com.benfante.musiccollection:music-collection-fx >----------
+    [INFO] Building music-collection-fx 1.0-SNAPSHOT
+    [INFO] --------------------------------[ jar ]---------------------------------
+    [INFO] 
+    ...
+    [INFO] ------------------------------------------------------------------------
+    [INFO] BUILD SUCCESS
+    [INFO] ------------------------------------------------------------------------
+    [INFO] Total time:  0.717 s
+    [INFO] Finished at: 2021-02-05T12:09:50+01:00
+    [INFO] ------------------------------------------------------------------------
+    ```
