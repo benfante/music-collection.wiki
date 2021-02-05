@@ -1,5 +1,3 @@
-# Developers: How to start?
-
 Some basic guidelines for setting your development environment.
 
 ## Install a Java Development Kit (JDK)
