@@ -83,3 +83,6 @@ If didn't installed Git, you usually can clone a repository using your preferred
 
 1. Click on the `Team\Git\Clone...` menu
 1. Fill the dialog window with the appropriates values:
+![NetBeans Git Clone dialog](https://raw.githubusercontent.com/wiki/benfante/music-collection/images/NetBeansGitClone.png)
+1. Next/Next/Finish buttons...
+1. Scan the repository for projects: it should found the `music-collection-fx` Maven project.
