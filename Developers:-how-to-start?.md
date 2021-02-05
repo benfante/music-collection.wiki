@@ -57,3 +57,29 @@ If you are using SDKMAN, type the following commands for downloading and install
     ```
 
     If you want, with SDKMAN you can [automate the activation](https://sdkman.io/usage#env) of a specific JDK when you enter in a directory.
+
+## Clone the repository
+
+Using Git (install git if you didn't already):
+
+```ShellSession
+$ git clone git@github.com:benfante/music-collection.git
+Cloning into 'music-collection'...
+remote: Enumerating objects: 8, done.
+remote: Counting objects: 100% (8/8), done.
+remote: Compressing objects: 100% (8/8), done.
+remote: Total 8 (delta 1), reused 0 (delta 0), pack-reused 0
+Ricezione degli oggetti: 100% (8/8), 5.38 KiB | 5.38 MiB/s, done.
+Risoluzione dei delta: 100% (1/1), done.
+```
+
+Then go to the project directory:
+
+```ShellSession
+cd music-collection
+```
+
+If didn't installed Git, you usually can clone a repository using your preferred IDE. For example, using NetBeans:
+
+1. Click on the `Team\Git\Clone...` menu
+1. Fill the dialog window with the appropriates values:
