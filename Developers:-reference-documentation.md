@@ -7,5 +7,8 @@
 
 * [Git](https://git-scm.com/)
 * [An Intro to Git and GitHub for Beginners (Tutorial)](https://product.hubspot.com/blog/git-and-github-tutorial-for-beginners)
+* [Git & GitHub Crash Course For Beginners](https://www.youtube.com/watch?v=SWYqp7iY_Tc) (video)
+* [Git & GitHub Tutorial](https://www.youtube.com/watch?v=xuB1Id2Wxak) (video)
 * [A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/)
 * [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
+* [GitHub Flow Tutorial: Basic workflow for git](https://www.youtube.com/watch?v=GgjIvUrOpmg) (video)
