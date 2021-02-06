@@ -2,6 +2,7 @@
 
 * [Jenkov's JavaFX Tutorials](http://tutorials.jenkov.com/javafx/index.html)
 * [OpenJFX](https://openjfx.io/)
+* [Scene Builder](https://gluonhq.com/products/scene-builder/)
 
 # Git
 
