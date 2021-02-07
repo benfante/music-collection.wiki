@@ -13,11 +13,11 @@ $ git pull
 Build the project:
 
 ```ShellSession
-$ .\mvnw clean verify
+$ ./mvnw clean verify
 ```
 
 Run the JavaFX application:
 
 ```ShellSession
-$ .\mvnw javafx:run
+$ ./mvnw javafx:run
 ```
