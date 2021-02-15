@@ -13,3 +13,7 @@
 * [A successful Git branching model](https://nvie.com/posts/a-successful-git-branching-model/)
 * [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
 * [GitHub Flow Tutorial: Basic workflow for git](https://www.youtube.com/watch?v=GgjIvUrOpmg) (video)
+
+# Spring
+
+* [Spring Boot and JavaFX integration](https://spring.io/blog/2019/01/16/spring-tips-javafx) (video)
