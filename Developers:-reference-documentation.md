@@ -17,3 +17,4 @@
 # Spring
 
 * [Spring Boot and JavaFX integration](https://spring.io/blog/2019/01/16/spring-tips-javafx) (video)
+* [JavaFX Weaver: Integration of JavaFX and Spring Boot](https://www.vojtechruzicka.com/javafx-spring-boot/)
